@@ -13,5 +13,30 @@ Onshape utilizes web-based CAD, and offers a number of benefits over traditional
 - Stable internet connection; Onshape doesn't need fast internet but might slow down if yours is flaky.
 
 ## Project Structure
-Onshape version history ....
+Try to follow this structure when you create and work on WISP parts and assemblies so that we can try to keep things consistent.
 
+- 📁 Project Folder
+  - 📁 Subteam Folder
+    - 📄 Main Document:
+      - Assembly
+      - Sub-assemblies
+      - Part Studios
+        - Main part
+        - Parts directly attached to main part
+      - Simulation results
+  - 📁 Subteam Folder
+    - 📄 Main Document
+  - 📄 Project Document
+    - Assembly of sub-assemblies
+    - Simulation results
+
+### Part studios vs assemblies
+
+See X doc from onshape with their explanation
+
+Simply put, any group of <10 or so parts that you intend to stay together as one piece should probably be a part studio, because it's made for referencing geometry (instead of mating features like mate connectors) and avoids having a boat load of single-part tabs.
+
+Example: Nozzle
+![image](https://github.com/user-attachments/assets/08bf5088-5422-41b9-9366-548df170f457)
+
+This is a part studio for a nozzle. The throat insert for the nozzle is intended to sit within the nozzle (as well as the spring part) and not be removed during use. Since we'll never have these parts separate in an assembly, it makes more sense to model them together in a single part studio where they are easily referenced. Then, they can be inserted into an assembly, either as individual parts or as a fixed body.
