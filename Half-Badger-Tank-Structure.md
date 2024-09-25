@@ -1,4 +1,3 @@
-# ICD FOR TANK
 ## Current tech specs for the HB Tank
 * Fuel Tank min: 6.76 L
 
