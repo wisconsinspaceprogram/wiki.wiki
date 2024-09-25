@@ -1,1 +1,0 @@
-[Half Badger ](https://github.com/wisconsinspaceprogram/wiki/wiki/Half-Badger-Tank-Structure)
