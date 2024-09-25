@@ -6,6 +6,8 @@
             * [Tank Structure](https://github.com/wisconsinspaceprogram/wiki/wiki/Half-Badger-Tank-Structure)
                 * Downcomer + fluid routing
                 * Tank piston
+            * Thrust Structure
+            * Avionics Bay + Nosecone
         * Avionics
         * Propulsion
             * TCA
