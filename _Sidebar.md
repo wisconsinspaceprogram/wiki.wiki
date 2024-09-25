@@ -1,5 +1,5 @@
 * Tools
-    * Onshape resources
+    * [Onshape Resources](https://github.com/wisconsinspaceprogram/wiki/wiki/Onshape-CAD-Guidelines)
 * Engineering
     * Half Badger
         * Structures
